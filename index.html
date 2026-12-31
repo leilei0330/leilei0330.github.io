@@ -3,209 +3,151 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Leilei Sun — researcher in 4D Gaussian Splatting and 3D/4D Reconstruction." />
-    <meta name="theme-color" content="#f4f2ec" />
-    <title>Leilei Sun — 3D &amp; 4D Vision</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b2924'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-size='28' fill='%23f4f2ec'%3ELS%3C/text%3E%3C/svg%3E" />
+    <meta name="description" content="Leilei Sun — Algorithm Engineer and Team Lead researching 4D Gaussian Splatting and 3D/4D Reconstruction at yingshen-ai." />
+    <meta name="theme-color" content="#0b0f0d" />
+    <title>Leilei Sun — 4D Spatial Intelligence</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e8eee7'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-size='27' fill='%230b0f0d'%3ELS%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="brand" href="#top" aria-label="Leilei Sun, home">
-          <span class="brand-mark">LS</span>
-          <span>Leilei Sun</span>
-        </a>
-        <nav class="navigation" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a class="nav-contact" href="#contact">
-            Contact
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" /></svg>
-          </a>
-        </nav>
-      </div>
+    <header class="topbar">
+      <a class="identity" href="#top" aria-label="Leilei Sun, home">
+        <span class="mark">LS</span>
+        <span class="identity-text">LEILEI SUN <span class="identity-descriptor">/ PERSONAL RESEARCH INTERFACE</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about">PROFILE</a>
+        <a href="#research">RESEARCH</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <div class="system-status"><span class="live-dot"></span>SYSTEM ONLINE <span class="location">/ BEIJING</span></div>
     </header>
 
-    <main id="main">
+    <aside class="rail" aria-hidden="true">
+      <span class="rail-vertical">EXPERIMENTAL PROFILE — LS.001</span>
+      <span class="rail-index">01—04</span>
+    </aside>
+
+    <main id="main" class="site-main">
       <section class="hero" id="about" aria-labelledby="profile-name">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow"><span class="status-dot"></span>3D &amp; 4D Computer Vision</p>
-            <h1 id="profile-name">Leilei Sun<span>.</span></h1>
-            <p class="hero-statement">Reconstructing the world<br /><em>as it moves.</em></p>
-            <p class="hero-intro">
-              I explore visual computing methods that turn images into rich spatial
-              representations, with a focus on dynamic scenes and four-dimensional worlds.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="mailto:sunleilei@yingshen-ai.com">
-                Get in touch
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5 15 10l-4.5 5" /></svg>
-              </a>
-              <a class="text-link" href="#research">Explore my research <span aria-hidden="true">↘</span></a>
-            </div>
-            <ul class="topic-list" aria-label="Research interests">
-              <li>4D Gaussian Splatting</li>
-              <li>3D Reconstruction</li>
-              <li>4D Reconstruction</li>
-            </ul>
-          </div>
+        <canvas id="scene" role="img" aria-label="Interactive four-dimensional Gaussian point cloud. Move the pointer to orbit and use the timeline to change the scene time."></canvas>
+        <i class="cross cross-a" aria-hidden="true"></i>
+        <i class="cross cross-b" aria-hidden="true"></i>
 
-          <div class="visual-card">
-            <div class="visual-topline">
-              <span>SPATIAL INTELLIGENCE</span>
-              <span>FIELD / 01</span>
-            </div>
-            <canvas id="scene" role="img" aria-label="An animated abstract point cloud representing a dynamic three-dimensional scene"></canvas>
-            <div class="axis-label axis-x">X</div>
-            <div class="axis-label axis-y">Y</div>
-            <div class="axis-label axis-t">T</div>
-            <div class="visual-caption">
-              <div>
-                <span class="caption-kicker">SPACE + TIME</span>
-                <strong>Beyond the static world.</strong>
-              </div>
-              <svg class="caption-icon" viewBox="0 0 44 44" aria-hidden="true">
-                <path d="M22 5v34M5 22h34M10 10l24 24M34 10 10 34" />
-                <circle cx="22" cy="22" r="8" />
-              </svg>
+        <div class="name-block">
+          <p class="kicker">RESEARCHER IN DYNAMIC VISION</p>
+          <h1 id="profile-name"><span>Leilei</span> <span class="outline-name">Sun</span></h1>
+          <p class="role">ALGORITHM ENGINEER <b>+</b> TEAM LEAD</p>
+        </div>
+
+        <aside class="specs" aria-label="Scene parameters">
+          <div class="spec-head"><span>FIELD PARAMETERS</span><span>LIVE</span></div>
+          <div class="spec-row"><span>REPRESENTATION</span><strong>GAUSSIAN</strong></div>
+          <div class="spec-row"><span>DIMENSIONS</span><strong class="accent">XYZ + T</strong></div>
+          <div class="spec-row"><span>PRIMITIVES</span><strong>00335</strong></div>
+          <div class="spec-row"><span>RENDER MODE</span><strong>REAL-TIME</strong></div>
+        </aside>
+
+        <div class="readout">
+          <div class="data">
+            <span class="data-label">CURRENT AFFILIATION</span>
+            <p>YINGSHEN-AI <span>/ ALGORITHM DEPT.</span></p>
+          </div>
+          <div class="data">
+            <span class="data-label">PRIMARY CONTACT</span>
+            <p><a href="mailto:sunleilei@yingshen-ai.com">sunleilei@yingshen-ai.com <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </div>
+
+        <nav class="research-index" aria-label="Research shortcuts">
+          <p class="research-index-title">ACTIVE RESEARCH VECTORS / 03</p>
+          <a class="research-shortcut" href="#research-4dgs"><span>01</span><strong>4D Gaussian Splatting</strong><small>XYZ.T</small></a>
+          <a class="research-shortcut" href="#research-3dr"><span>02</span><strong>3D Reconstruction</strong><small>GEO</small></a>
+          <a class="research-shortcut" href="#research-4dr"><span>03</span><strong>4D Reconstruction</strong><small>DYN</small></a>
+        </nav>
+
+        <div class="timeline" aria-label="Scene playback controls">
+          <div class="timeline-label">
+            <span>TEMPORAL SEQUENCE</span>
+            <span class="timeline-duration">00:00:00 — 00:00:06</span>
+            <span class="timeline-hint">DRAG TO SCRUB / MOVE TO ORBIT</span>
+          </div>
+          <div class="timeline-controls">
+            <button id="playback-toggle" class="playback-toggle" type="button" aria-label="Pause scene animation">PAUSE</button>
+            <div class="scrubber-wrap">
+              <input id="time-scrubber" type="range" min="0" max="600" value="374" step="1" aria-label="Scene time in hundredths of a second" />
+              <output id="time-readout" for="time-scrubber">T = 03.74</output>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="identity-strip" aria-label="Profile details">
-        <div class="container identity-grid">
-          <div class="identity-item">
-            <span class="detail-label">CURRENT AFFILIATION</span>
-            <strong>yingshen-ai</strong>
-          </div>
-          <div class="identity-item">
-            <span class="detail-label">EMAIL</span>
-            <a href="mailto:sunleilei@yingshen-ai.com">sunleilei@yingshen-ai.com</a>
-          </div>
-          <div class="identity-item">
-            <span class="detail-label">RESEARCH FOCUS</span>
-            <strong>3D &amp; 4D Vision</strong>
-          </div>
-        </div>
-      </section>
-
-      <section class="research section" id="research" aria-labelledby="research-title">
-        <div class="container">
-          <div class="section-heading">
-            <div>
-              <p class="section-index">01 / RESEARCH</p>
-              <h2 id="research-title">From pixels to<br /><em>living scenes.</em></h2>
-            </div>
-            <p class="section-summary">
-              My research interests center on representing both the geometry and the motion
-              of our world—making visual scenes easier to reconstruct, render, and understand.
-            </p>
-          </div>
-
-          <div class="research-grid">
-            <article class="research-card featured-card">
-              <div class="card-topline">
-                <span class="card-number">01</span>
-                <svg class="research-graphic gaussian-graphic" viewBox="0 0 180 100" aria-hidden="true">
-                  <g class="graphic-orbits">
-                    <ellipse cx="90" cy="50" rx="65" ry="25" />
-                    <ellipse cx="90" cy="50" rx="65" ry="25" transform="rotate(60 90 50)" />
-                    <ellipse cx="90" cy="50" rx="65" ry="25" transform="rotate(120 90 50)" />
-                  </g>
-                  <g class="graphic-points">
-                    <circle cx="90" cy="50" r="7" /><circle cx="54" cy="29" r="4" />
-                    <circle cx="128" cy="33" r="5" /><circle cx="67" cy="76" r="5" />
-                    <circle cx="126" cy="71" r="3" /><circle cx="38" cy="53" r="3" />
-                  </g>
-                </svg>
-              </div>
-              <div class="card-content">
-                <p class="card-tag">DYNAMIC REPRESENTATION</p>
-                <h3>4D Gaussian Splatting</h3>
-                <p>Representing dynamic scenes with explicit, efficient primitives—bridging spatial structure and temporal change.</p>
-              </div>
-            </article>
-
-            <article class="research-card">
-              <div class="card-topline">
-                <span class="card-number">02</span>
-                <svg class="research-graphic cube-graphic" viewBox="0 0 180 100" aria-hidden="true">
-                  <g>
-                    <path d="m90 13 48 27v48l-48 27-48-27V40z" transform="translate(0 -13)" />
-                    <path d="m42 27 48 28 48-28M90 55v48" />
-                    <path d="m66 13 48 28v48M114 13 66 41v48" opacity=".45" />
-                  </g>
-                  <circle cx="90" cy="55" r="4" />
-                </svg>
-              </div>
-              <div class="card-content">
-                <p class="card-tag">SPATIAL STRUCTURE</p>
-                <h3>3D Reconstruction</h3>
-                <p>Recovering geometry and appearance from visual observations to build faithful representations of static environments.</p>
-              </div>
-            </article>
-
-            <article class="research-card">
-              <div class="card-topline">
-                <span class="card-number">03</span>
-                <svg class="research-graphic timeline-graphic" viewBox="0 0 180 100" aria-hidden="true">
-                  <path class="timeline" d="M22 77h136" />
-                  <g class="timeline-frames">
-                    <rect x="29" y="24" width="34" height="38" rx="2" />
-                    <rect x="73" y="17" width="34" height="45" rx="2" />
-                    <rect x="117" y="9" width="34" height="53" rx="2" />
-                  </g>
-                  <path d="m44 48 8-9 8 9M83 43l7-12 8 12M127 36l7-14 8 14" opacity=".6" />
-                  <circle cx="46" cy="77" r="3" /><circle cx="90" cy="77" r="3" /><circle cx="134" cy="77" r="3" />
-                </svg>
-              </div>
-              <div class="card-content">
-                <p class="card-tag">MOTION &amp; TIME</p>
-                <h3>4D Reconstruction</h3>
-                <p>Capturing shape, motion, and appearance over time to understand scenes as evolving, four-dimensional worlds.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact section" id="contact" aria-labelledby="contact-title">
-        <div class="container contact-grid">
+      <section class="research-section" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
           <div>
-            <p class="section-index">02 / CONTACT</p>
-            <h2 id="contact-title">Let’s talk about<br /><em>dynamic worlds.</em></h2>
+            <p class="section-code">MODULE 02 / RESEARCH VECTORS</p>
+            <h2 id="research-title">Spatial structure.<br /> <span>Temporal intelligence.</span></h2>
           </div>
-          <div class="contact-details">
-            <p>For research exchanges, questions, or collaboration, feel free to reach out.</p>
-            <a class="email-link" href="mailto:sunleilei@yingshen-ai.com">
-              <span>sunleilei@yingshen-ai.com</span>
-              <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 23 23 5M8 5h15v15" /></svg>
-            </a>
-            <div class="alternate-email">
-              <span>Alternate email</span>
-              <a href="mailto:leileisun230@gmail.com">leileisun230@gmail.com</a>
+          <p class="section-summary">My research explores explicit visual representations that make static and dynamic scenes easier to reconstruct, render, and understand.</p>
+        </div>
+
+        <div class="research-list">
+          <article class="research-entry" id="research-4dgs">
+            <span class="entry-number">01</span>
+            <div class="entry-title"><span class="entry-code">RV—4DGS</span><h3>4D Gaussian Splatting</h3></div>
+            <p>Representing dynamic scenes with explicit, efficient primitives—bridging spatial structure and temporal change for novel view synthesis.</p>
+            <div class="entry-visual gaussian-symbol" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+          </article>
+          <article class="research-entry" id="research-3dr">
+            <span class="entry-number">02</span>
+            <div class="entry-title"><span class="entry-code">RV—3DR</span><h3>3D Reconstruction</h3></div>
+            <p>Recovering geometry and appearance from visual observations to build faithful representations of static environments.</p>
+            <div class="entry-visual cube-symbol" aria-hidden="true">
+              <svg viewBox="0 0 90 90"><path d="m45 9 29 17v34L45 77 16 60V26zM16 26l29 17 29-17M45 43v34" /><circle cx="45" cy="43" r="3" /></svg>
             </div>
-            <div class="contact-affiliation">
-              <span>Current affiliation</span>
-              <strong>yingshen-ai</strong>
-            </div>
+          </article>
+          <article class="research-entry" id="research-4dr">
+            <span class="entry-number">03</span>
+            <div class="entry-title"><span class="entry-code">RV—4DR</span><h3>4D Reconstruction</h3></div>
+            <p>Capturing shape, motion, and appearance over time to understand scenes as evolving, four-dimensional worlds.</p>
+            <div class="entry-visual frames-symbol" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-heading">
+          <p class="section-code">MODULE 03 / OPEN CHANNEL</p>
+          <h2 id="contact-title">Let’s reconstruct<br /> <span>what’s next.</span></h2>
+          <p>For research exchanges, questions, or collaboration, feel free to reach out.</p>
+        </div>
+        <div class="contact-records">
+          <a class="contact-record" href="mailto:sunleilei@yingshen-ai.com">
+            <span class="data-label">PRIMARY EMAIL / 01</span>
+            <strong>sunleilei@yingshen-ai.com</strong><span class="record-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-record" href="mailto:leileisun230@gmail.com">
+            <span class="data-label">ALTERNATE EMAIL / 02</span>
+            <strong>leileisun230@gmail.com</strong><span class="record-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="contact-record static-record">
+            <span class="data-label">CURRENT AFFILIATION / 03</span>
+            <strong>yingshen-ai</strong><span class="record-detail">ALGORITHM DEPARTMENT · BEIJING, CHINA</span>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-wrap">
-        <p>© <span id="year">2026</span> Leilei Sun</p>
-        <p>3D / 4D VISION · DYNAMIC SCENES</p>
-        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-      </div>
+      <span>© <span id="year">2026</span> LEILEI SUN</span>
+      <span class="coordinates">39.9042° N / 116.4074° E — BEIJING, CN</span>
+      <a href="#top">BACK TO TOP ↑</a>
     </footer>
   </body>
 </html>
